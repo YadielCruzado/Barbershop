@@ -1,0 +1,26 @@
+Features
+1. home page
+    A. About section
+        a. Put pictures in a carrusel and make them look good
+        b. arreglar nav bar 
+        c. crear un footer
+    B. services and prices
+        a. make a better service and prices area
+    C. photo gallery
+2. Appointment page
+    A. Choose a service, barber, and time slot.
+    b. Get email or text confirmations.
+
+
+Other Features
+1. Custommers reviews 
+    A. Show reviews from Google or let users leave their own.
+2. Live chat
+    A. create a quick way to ask questions or book appointments.
+
+
+Design 
+Backend
+1. Admin Dashboard 
+    A. Manage appointments, barbers, and customers.
+
